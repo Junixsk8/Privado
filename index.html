@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Área Privada</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <!-- Capa / Hero -->
+    <header class="hero" id="hero">
+      <img src="capa.jpg" alt="Capa" class="hero__img">
+      <div class="hero__overlay">
+        <h1>Bem-vindo(a)</h1>
+        <p>Galeria privada — desbloqueie para ver</p>
+
+        <div class="controls">
+          <audio id="bgm" loop preload="auto">
+            <source src="RECEBI MSG DA TUA AMIGUINHA.mp3" type="audio/mpeg">
+            Seu navegador não suporta áudio.
+          </audio>
+          <button id="musicBtn" class="btn small">▶ Música</button>
+          <button id="openAccess" class="btn">Desbloquear</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Modal de Acesso -->
+    <div id="modal" class="modal hidden" aria-hidden="true">
+      <div class="modal__box" role="dialog" aria-modal="true">
+        <button id="closeModal" class="modal__close" aria-label="Fechar">✕</button>
+        <h2>Acesso Restrito</h2>
+        <p>Digite a senha para acessar a galeria</p>
+
+        <div id="passArea" class="pass-area">
+          <input id="password" type="password" inputmode="numeric" maxlength="12" placeholder="Senha">
+          <button id="confirmPass" class="btn">Entrar</button>
+        </div>
+
+
+      </div>
+    </div>
+
+    <!-- Galeria (inicialmente oculta) -->
+    <section id="gallery" class="gallery hidden" aria-hidden="true">
+      <div class="gallery__top">
+        <h2>Minhas Fotos</h2>
+        <div>
+          <button id="logout" class="btn ghost">Sair</button>
+        </div>
+      </div>
+
+      <div class="grid">
+        
+<a class="thumb" href="foto1.jpg"><img src="g1.jpg" alt="foto 1"></a>
+<a class="thumb" href="foto2.jpg"><img src="g2.jpg" alt="foto 2"></a>
+<a class="thumb" href="foto3.jpg"><img src="g3.jpg" alt="foto 3"></a>
+<a class="thumb" href="foto4.jpg"><img src="g4.jpg" alt="foto 4"></a>
+<a class="thumb" href="foto5.jpg"><img src="g5.jpg" alt="foto 5"></a>
+<a class="thumb" href="foto6.jpg"><img src="g6.jpg" alt="foto 6"></a>
+<a class="thumb" href="foto7.jpg"><img src="g7.jpg" alt="foto 7"></a>
+<a class="thumb" href="foto8.jpg"><img src="g8.jpg" alt="foto 8"></a>
+<a class="thumb" href="foto9.jpg"><img src="g9.jpg" alt="foto 9"></a>
+<a class="thumb" href="foto10.jpg"><img src="g10.jpg" alt="foto 10"></a>
+<a class="thumb" href="foto11.jpg"><img src="g11.jpg" alt="foto 11"></a>
+<a class="thumb" href="foto12.jpg"><img src="g12.jpg" alt="foto 12"></a>
+<a class="thumb" href="foto13.jpg"><img src="g13.jpg" alt="foto 13"></a>
+<a class="thumb" href="foto14.jpg"><img src="g14.jpg" alt="foto 14"></a>
+<a class="thumb" href="foto15.jpg"><img src="g15.jpg" alt="foto 15"></a>
+<a class="thumb" href="foto16.jpg"><img src="g16.jpg" alt="foto 16"></a>
+<a class="thumb" href="foto17.jpg"><img src="g17.jpg" alt="foto 17"></a>
+<a class="thumb" href="foto18.jpg"><img src="g18.jpg" alt="foto 18"></a>
+<a class="thumb" href="foto19.jpg"><img src="g19.jpg" alt="foto 19"></a>
+<a class="thumb" href="foto20.jpg"><img src="g20.jpg" alt="foto 20"></a>
+<a class="thumb" href="foto21.jpg"><img src="g21.jpg" alt="foto 21"></a>
+<a class="thumb" href="foto22.jpg"><img src="g22.jpg" alt="foto 22"></a>
+<a class="thumb" href="foto23.jpg"><img src="g23.jpg" alt="foto 23"></a>
+<a class="thumb" href="foto24.jpg"><img src="g24.jpg" alt="foto 24"></a>
+<a class="thumb" href="foto25.jpg"><img src="g25.jpg" alt="foto 25"></a>
+<a class="thumb" href="foto26.jpg"><img src="g26.jpg" alt="foto 26"></a>
+<a class="thumb" href="foto27.jpg"><img src="g27.jpg" alt="foto 27"></a>
+<a class="thumb" href="foto28.jpg"><img src="g28.jpg" alt="foto 28"></a>
+<a class="thumb" href="foto29.jpg"><img src="g29.jpg" alt="foto 29"></a>
+<a class="thumb" href="foto30.jpg"><img src="g30.jpg" alt="foto 30"></a>
+<a class="thumb" href="foto31.jpg"><img src="g31.jpg" alt="foto 31"></a>
+<a class="thumb" href="foto32.jpg"><img src="g32.jpg" alt="foto 32"></a>
+<a class="thumb" href="foto33.jpg"><img src="g33.jpg" alt="foto 33"></a>
+<a class="thumb" href="foto34.jpg"><img src="g34.jpg" alt="foto 34"></a>
+<a class="thumb" href="foto35.jpg"><img src="g35.jpg" alt="foto 35"></a>
+<a class="thumb" href="foto36.jpg"><img src="g36.jpg" alt="foto 36"></a>
+<a class="thumb" href="foto37.jpg"><img src="g37.jpg" alt="foto 37"></a>
+<a class="thumb" href="foto38.jpg"><img src="g38.jpg" alt="foto 38"></a>
+<a class="thumb" href="foto39.jpg"><img src="g39.jpg" alt="foto 39"></a>
+<a class="thumb" href="foto40.jpg"><img src="g40.jpg" alt="foto 40"></a>
+<a class="thumb" href="foto41.jpg"><img src="g41.jpg" alt="foto 41"></a>
+<a class="thumb" href="foto42.jpg"><img src="g42.jpg" alt="foto 42"></a>
+<a class="thumb" href="foto43.jpg"><img src="g43.jpg" alt="foto 43"></a>
+<a class="thumb" href="foto44.jpg"><img src="g44.jpg" alt="foto 44"></a>
+<a class="thumb" href="foto45.jpg"><img src="g45.jpg" alt="foto 45"></a>
+<a class="thumb" href="foto46.jpg"><img src="g46.jpg" alt="foto 46"></a>
+<a class="thumb" href="foto47.jpg"><img src="g47.jpg" alt="foto 47"></a>
+
+<a class="thumb" href="foto49.jpg"><img src="g49.jpg" alt="foto 49"></a>
+<a class="thumb" href="foto50.jpg"><img src="g50.jpg" alt="foto 50"></a>
+<a class="thumb" href="foto51.jpg"><img src="g51.jpg" alt="foto 51"></a>
+<a class="thumb" href="foto52.jpg"><img src="g52.jpg" alt="foto 52"></a>
+<a class="thumb" href="foto53.jpg"><img src="g53.jpg" alt="foto 53"></a>
+<a class="thumb" href="foto54.jpg"><img src="g54.jpg" alt="foto 54"></a>
+<a class="thumb" href="foto55.jpg"><img src="g55.jpg" alt="foto 55"></a>
+<a class="thumb" href="foto56.jpg"><img src="g56.jpg" alt="foto 56"></a>
+<a class="thumb" href="foto57.jpg"><img src="g57.jpg" alt="foto 57"></a>
+<a class="thumb" href="foto58.jpg"><img src="g58.jpg" alt="foto 58"></a>
+<a class="thumb" href="foto59.jpg"><img src="g59.jpg" alt="foto 59"></a>
+<a class="thumb" href="foto60.jpg"><img src="g60.jpg" alt="foto 60"></a>
+<a class="thumb" href="foto61.jpg"><img src="g61.jpg" alt="foto 61"></a>
+<a class="thumb" href="foto62.jpg"><img src="g62.jpg" alt="foto 62"></a>
+<a class="thumb" href="foto63.jpg"><img src="g63.jpg" alt="foto 63"></a>
+<a class="thumb" href="foto65.jpg"><img src="g65.jpg" alt="foto 65"></a>
+<a class="thumb" href="foto66.jpg"><img src="g66.jpg" alt="foto 66"></a>
+<a class="thumb" href="foto67.jpg"><img src="g67.jpg" alt="foto 67"></a>
+<a class="thumb" href="foto68.jpg"><img src="g68.jpg" alt="foto 68"></a>
+<a class="thumb" href="foto69.jpg"><img src="g69.jpg" alt="foto 69"></a>
+<a class="thumb" href="foto70.jpg"><img src="g70.jpg" alt="foto 70"></a>
+<a class="thumb" href="foto71.jpg"><img src="g71.jpg" alt="foto 71"></a>
+<a class="thumb" href="foto72.jpg"><img src="g72.jpg" alt="foto 72"></a>
+<a class="thumb" href="foto73.jpg"><img src="g73.jpg" alt="foto 73"></a>
+<a class="thumb" href="foto74.jpg"><img src="g74.jpg" alt="foto 74"></a>
+<a class="thumb" href="foto75.jpg"><img src="g75.jpg" alt="foto 75"></a>
+<a class="thumb" href="foto76.jpg"><img src="g76.jpg" alt="foto 76"></a>
+<a class="thumb" href="foto77.jpg"><img src="g77.jpg" alt="foto 77"></a>
+<a class="thumb" href="foto78.jpg"><img src="g78.jpg" alt="foto 78"></a>
+
+
+      </div>
+    </section>
+
+    <!-- Lightbox simples -->
+    <div id="lightbox" class="lightbox hidden" aria-hidden="true">
+      <button id="lbClose" class="lightbox__close" aria-label="Fechar">✕</button>
+      <img id="lbImg" src="" alt="">
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
